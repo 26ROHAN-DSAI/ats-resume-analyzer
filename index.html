@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Optimizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>AI Resume Optimizer</h1>
+
+    <div class="card">
+
+        <label>Upload Resume (PDF)</label>
+        <input type="file" id="resumeFile">
+
+        <label>Paste Job Description</label>
+        <textarea id="jobDescription" rows="6"></textarea>
+
+        <button onclick="analyzeResume()">Analyze Resume</button>
+
+    </div>
+
+    <div id="result" class="result-card">
+
+    <div class="meter-container">
+        <svg class="progress-ring" width="150" height="150">
+            <circle
+                class="progress-ring-circle"
+                stroke="#3b82f6"
+                stroke-width="10"
+                fill="transparent"
+                r="60"
+                cx="75"
+                cy="75"/>
+        </svg>
+
+        <div class="score-text" id="scoreText">0%</div>
+    </div>
+
+    <div id="details"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
